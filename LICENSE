@@ -1,0 +1,8 @@
+Copyright (c) 2026 Arya Azizi. All rights reserved.
+
+This source code is published for viewing and evaluation only. No permission is
+granted to copy, modify, distribute, sublicense or use it commercially without the
+prior written permission of the copyright holder.
+
+The dataset in data/ilpd.csv is NOT covered by this notice: it is the UCI ILPD dataset,
+licensed under CC BY 4.0 (see data/README.md). Third-party libraries keep their own licenses.

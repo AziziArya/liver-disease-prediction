@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+# trained models are re-created by running the notebook
+models/
+*.joblib
+*.keras
+*.h5
+catboost_info/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
